@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 require __DIR__ . '/../src/bootstrap.php';
 
-$abonado = ['dni' => '', 'first_name' => '', 'last_name' => '', 'address' => '', 'email' => '', 'birthday' => ''];
+$abonado = ['dni' => '', 'nombre' => '', 'apellidos' => '', 'direccion' => '', 'email' => '', 'fechaNacimiento' => ''];
 $errors = [];
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -14,7 +14,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     if ($errors === []) {
         create_abonado($abonado);
-        flash_set('success', 'El abonado ' . $abonado['first_name'] . ' ' . $abonado['last_name'] . ' se ha creado correctamente.');
+        flash_set('success', 'El abonado ' . $abonado['nombre'] . ' ' . $abonado['apellidos'] . ' se ha creado correctamente.');
         redirect('index.php');
     }
 

@@ -3,11 +3,11 @@
     <?php
     $fields = [
         'dni' => ['DNI', 'text'],
-        'first_name' => ['Nombre', 'text'],
-        'last_name' => ['Apellidos', 'text'],
-        'address' => ['Dirección', 'text'],
+        'nombre' => ['Nombre', 'text'],
+        'apellidos' => ['Apellidos', 'text'],
+        'direccion' => ['Dirección', 'text'],
         'email' => ['eMail', 'email'],
-        'birthday' => ['Fecha de Nacimiento', 'date'],
+        'fechaNacimiento' => ['Fecha de Nacimiento', 'date'],
     ];
     ?>
     <?php foreach ($fields as $name => [$label, $type]): ?>

@@ -5,13 +5,13 @@ declare(strict_types=1);
 function validate_abonado(array $input): array
 {
     $data = [
-        'first_name' => trim((string) ($input['first_name'] ?? '')),
-        'last_name' => trim((string) ($input['last_name'] ?? '')),
+        'nombre' => trim((string) ($input['nombre'] ?? '')),
+        'apellidos' => trim((string) ($input['apellidos'] ?? '')),
         'email' => trim((string) ($input['email'] ?? '')),
     ];
     $errors = [];
 
-    foreach (['first_name' => 'El nombre', 'last_name' => 'El apellido'] as $field => $label) {
+    foreach (['nombre' => 'El nombre', 'apellidos' => 'El apellido'] as $field => $label) {
         if ($data[$field] === '') {
             $errors[$field] = $label . ' es obligatorio.';
         } elseif (mb_strlen($data[$field]) > 35) {
