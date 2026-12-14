@@ -26,7 +26,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     if ($errors === []) {
         update_abonado($id, $abonado);
-        flash_set('success', 'El abonado ' . $abonado['first_name'] . ' ' . $abonado['last_name'] . ' se ha actualizado correctamente.');
+        flash_set('success', 'El abonado ' . $abonado['nombre'] . ' ' . $abonado['apellidos'] . ' se ha actualizado correctamente.');
         redirect('index.php');
     }
 

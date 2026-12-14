@@ -5,8 +5,11 @@ declare(strict_types=1);
 function validate_abonado(array $input): array
 {
     $data = [
+        'dni' => trim((string) ($input['dni'] ?? '')),
         'nombre' => trim((string) ($input['nombre'] ?? '')),
         'apellidos' => trim((string) ($input['apellidos'] ?? '')),
+        'direccion' => trim((string) ($input['direccion'] ?? '')),
+        'fechaNacimiento' => trim((string) ($input['fechaNacimiento'] ?? '')),
         'email' => trim((string) ($input['email'] ?? '')),
     ];
     $errors = [];
